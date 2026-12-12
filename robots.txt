@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /phone-mic/
+Sitemap: https://gunmm.github.io/phone-mic/sitemap.xml
